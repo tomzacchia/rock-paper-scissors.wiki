@@ -13,7 +13,7 @@ I used IIFEs to create the 3 controllers shown in the flow diagram. IIFEs allow 
   // ES6 
   { method1 }
 ```
-The reveal pattern also makes it easier to determine what is being publicly exposed. [example lines 78-87](https://github.com/tomzacchia/rock-paper-scissors/blob/master/src/js/game-controller.js).
+The reveal pattern also makes it easier to determine what is being publicly exposed. [Example: lines 78-87](https://github.com/tomzacchia/rock-paper-scissors/blob/master/src/js/game-controller.js).
 
 Another reason I used modules was to separate concerns. Any data flow between the Game and UI modules is orchestrated by the App module. In this manner it made it easier to debug since each module has unique responsibilities, i.e I only need to investigate the UI module for any animation bugs.
 
