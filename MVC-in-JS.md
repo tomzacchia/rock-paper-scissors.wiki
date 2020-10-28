@@ -12,7 +12,7 @@ I used IIFEs to create the 3 controllers shown in the flow diagram. IIFEs allow 
 
   // ES6 
   { method1 }
-```. 
+```
 In modules where there were many methods, I found that this made code easier to read [example](https://github.com/tomzacchia/rock-paper-scissors/blob/master/src/js/game-controller.js).
 
 Another reason for the use of modules was to separate concerns. Any data flow between the Game and UI modules is orchestrated by the App module. In this manner it also makes it easier to debug since each module has unique responsibilities, i.e I only need to investigate the UI module for any animation bugs.
