@@ -6,6 +6,4 @@ Imagine the following:
 
 I opened up the URL in Chrome on my laptop and played with the game a bit just to make sure everything was working as it should on different sized devices. I then took out my iphone for further validation only to find out that nothing was rendering when a player wins or loses against the bot.
 
-<img src="http://gph.is/2d3jyUI" alt="frustration">
-
-![frustration](http://gph.is/2d3jyUI)
+<iframe src="https://giphy.com/embed/ql4LidslabKpi" width="480" height="271" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/irritated-ql4LidslabKpi">via GIPHY</a></p>
