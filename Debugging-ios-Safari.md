@@ -8,6 +8,9 @@ I opened up the URL in Chrome on my laptop and played with the game a bit just t
 
 <img src="https://i0.wp.com/www.throughthewoodstherapy.com/wp-content/uploads/2016/08/shutterstock_400718536-e1494629616829.jpg?fit=675%2C450&ssl=1" alt="frustration" width="50%" height="auto">
 
+## Rabbit Hole #1
 I stared at my iphone in complete disbelief. I thought to myself "how the hell do I debug on an iphone? 😭😭". Fortunately some heavily Googling I found [How to debug on mobile Safari](https://www.kenst.com/2019/03/how-to-debug-problems-on-mobile-safari/) and [How to access webpack dev server from mobile Safari](https://egghead.io/lessons/javascript-access-webpack-dev-server-from-mobile-safari-on-an-iphone). Avoiding installing an emulator and such saved quite a bit of time. Additionally Safari's dev tools closely resembles that of Chrome, both in terms of functionality and user interface made debugging, making the experience somewhat enjoyable. In the end the root of the problem was the following error:
 
 <img src="https://github.com/tomzacchia/rock-paper-scissors/blob/master/design/safari-dev-tool.png" alt="safari-error">
+
+## Rabbit Hole #2
