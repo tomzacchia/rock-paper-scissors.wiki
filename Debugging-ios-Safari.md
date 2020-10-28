@@ -8,4 +8,4 @@ I opened up the URL in Chrome on my laptop and played with the game a bit just t
 
 <img src="http://gph.is/2d3jyUI" alt="frustration">
 
-![frustration](https://giphy.com/gifs/irritated-ql4LidslabKpi/links)
+![frustration](http://gph.is/2d3jyUI)
